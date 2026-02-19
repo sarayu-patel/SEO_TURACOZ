@@ -1,0 +1,11 @@
+streamlit
+google-generativeai
+requests
+python-dotenv
+trafilatura
+requests
+beautifulsoup4
+pandas
+urllib3
+python-docx
+xlsxwriter
